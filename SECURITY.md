@@ -4,7 +4,7 @@
 
 If you discover a security vulnerability in OpenKhazana (such as authentication bypass, SQL/SSRF injection, cross-tenant data leakage, or XSS), please **do not open a public GitHub issue**.
 
-Instead, report it privately via GitHub Security Advisories on `https://github.com/Khashif-Finance/OpenKhazana/security/advisories/new` with:
+Instead, report it privately via GitHub Security Advisories on `https://github.com/zykeit/OpenKhazana/security/advisories/new` with:
 - A clear description of the vulnerability and affected files/endpoints.
 - Steps to reproduce or a proof-of-concept request.
 - Any suggested remediation.

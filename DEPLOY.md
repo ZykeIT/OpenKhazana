@@ -31,7 +31,7 @@ OpenKhazana ships with a turnkey **Docker Compose + Caddy 2 Automatic HTTPS + Po
 ## Step 2 — Clone & Configure `.env`
 
 ```bash
-git clone https://github.com/Khashif-Finance/OpenKhazana.git /opt/openkhazana
+git clone https://github.com/zykeit/OpenKhazana.git /opt/openkhazana
 cd /opt/openkhazana
 cp .env.example .env
 ```

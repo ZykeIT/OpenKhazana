@@ -4,9 +4,9 @@
 
 ### Institutional-Grade Open-Source Pakistan Financial Market Terminal & Multi-Asset Portfolio Platform
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-059669?style=for-the-badge)](https://github.com/Khashif-Finance/OpenKhazana/releases/tag/v1.0.0)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-059669?style=for-the-badge)](https://github.com/zykeit/OpenKhazana/releases/tag/v1.0.0)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=for-the-badge)](./LICENSE)
-[![CI](https://img.shields.io/github/actions/workflow/status/Khashif-Finance/OpenKhazana/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/Khashif-Finance/OpenKhazana/actions)
+[![CI](https://img.shields.io/github/actions/workflow/status/zykeit/OpenKhazana/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/zykeit/OpenKhazana/actions)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](./apps/api)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js&logoColor=white)](./apps/web)
 [![Self-Hosted & SaaS Ready](https://img.shields.io/badge/Deploy-Local%20%7C%20VPS%20Caddy%20HTTPS-10b981?style=for-the-badge)](./DEPLOY.md)
@@ -227,15 +227,16 @@ OpenKhazana is open-source software provided strictly for informational, analyti
 
 ---
 
-## Credits
+## Credits & Attribution
 
-Built by **Khashif Sarfraz** with **Gemini**.
+- **Maintained by**: [ZykeIT](https://github.com/zykeit) (Information & Technology)
+- **Open-Source Origin & Independent Contributor**: [Khashif.Finance](https://github.com/Khashif-Finance) *(independent, non-commercial open-source contributor)*
 
 ---
 
 ## License
 
-Copyright 2026 Khashif Sarfraz.
+Copyright 2026 ZykeIT.
 
 Licensed under the **Apache License, Version 2.0** (the "License"); you may not use this project except in compliance with the License. You may obtain a copy of the License in the [`LICENSE`](./LICENSE) file or at:
 

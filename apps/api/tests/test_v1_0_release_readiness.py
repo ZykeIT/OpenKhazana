@@ -193,7 +193,7 @@ async def test_v1_0_index_movers_dividend_calendar_admin_and_bookmark_isolation(
                 json={
                     "email": "admin1@example.com",
                     "password": "AdminPassword123!",
-                    "full_name": "Khashif Admin",
+                    "full_name": "Workspace Admin",
                     "filer_status": "ACTIVE_FILER",
                 },
             )

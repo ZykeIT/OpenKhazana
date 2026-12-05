@@ -767,19 +767,26 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <footer className="border-t border-[var(--border)] py-6 px-4 text-xs okz-muted">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span>
-              Built by <strong className="text-[var(--text)]">Khashif Sarfraz</strong> with{" "}
-              <strong className="text-emerald-500">Gemini</strong>
-            </span>
-            <span>&middot;</span>
             <a
-              href="https://github.com/Khashif-Finance/OpenKhazana"
+              href="https://github.com/zykeit/OpenKhazana"
               target="_blank"
               rel="noreferrer"
               className="text-emerald-500 hover:underline font-medium"
             >
               OpenKhazana (Apache-2.0)
             </a>
+            <span>&middot;</span>
+            <span>
+              Maintained by{" "}
+              <a
+                href="https://github.com/zykeit"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[var(--text)] hover:text-emerald-500 font-semibold"
+              >
+                ZykeIT
+              </a>
+            </span>
             <span>&middot;</span>
             <span>{localMode ? "Local Self-Hosted Mode" : "Multi-User Cloud Mode"}</span>
           </div>
